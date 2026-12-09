@@ -1,39 +1,49 @@
+![GitHub stars](https://img.shields.io/github/stars/selvangit/playbook-forge-skill?style=flat) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 # Playbook Forge
 
-A Claude skill that turns any recurring job into a reusable **playbook** for one
-general agent — instead of building a separate agent for every task.
+**Stop building a new agent for every task. Give one agent a playbook.**
 
-## Why
+Playbook Forge is a Claude skill that turns any recurring job into a reusable **playbook** — a structured file one general agent can run again and again, instead of a fragile pile of chat history or a shelf of half-finished single-task agents.
 
-Separate agents per task means separate prompts to maintain, and most of them end
-up half-finished. Teams learned this long ago with people: you don't hire a new
-person for every job, you give one good person a playbook. Playbook Forge builds
-that playbook with you:
+## Why playbooks beat more agents
 
-1. **Interview** — the agent asks how the work is done (trigger, inputs, steps,
-   edge cases, judgment calls, output, never-list) and reflects it back for
-   correction.
-2. **Toolbox** — templates, scripts, docs, and examples saved once and linked to
-   the playbook as rules, so nothing is rebuilt per run.
-3. **Definition of Done** — a checklist inside the playbook so the agent
-   self-checks its output before handing it back.
+Separate agents per task means separate prompts to maintain, and most of them end up half-finished. Teams learned this long ago with people: you don't hire a new person for every job — you give one good person a playbook. Playbook Forge builds that playbook with you, in three parts:
 
-Golden rule: when output is wrong, **fix the playbook, not the chat** — one edit
-improves every future run.
+1. **Interview** — the agent asks how the work is actually done (trigger, inputs, steps, edge cases, judgment calls, output format, the never-list) and reflects it back for correction before writing anything.
+2. **Toolbox** — the templates, scripts, docs, and examples the job needs, saved once and linked into the playbook as rules, so nothing is rebuilt per run.
+3. **Definition of Done** — a checklist inside the playbook so the agent self-checks its output before handing it back.
+
+**Golden rule:** when the output is wrong, *fix the playbook, not the chat* — one edit improves every future run.
+
+## See it
+
+<!-- SCREENSHOT/EXAMPLE PLACEHOLDER: add one worked example here — e.g. a screenshot of a generated playbook file, or a short before/after (job described in chat → the playbook it produced). -->
 
 ## Install
 
-Copy the `playbook_forge` folder into your Claude skills directory, or install it
-as part of a skills collection. The skill triggers when you ask to automate,
-delegate, or document a recurring task, or when you're about to build a one-off
-agent for a single job.
+Copy this folder into your Claude skills directory:
 
-## Contents
+```bash
+git clone https://github.com/selvangit/playbook-forge-skill.git
+cp -r playbook-forge-skill ~/.claude/skills/playbook-forge
+```
 
-- `SKILL.md` — the skill itself
-- `templates/playbook-template.md` — the playbook skeleton
-- `templates/interview-prompts.md` — copy-paste questions to extract a job into a playbook
+Then ask Claude: *"Use Playbook Forge to turn this job into a playbook"* and describe the recurring work. The full method lives in `SKILL.md`; starter templates are in `templates/`.
+
+## Who it's for
+
+- Anyone running the same multi-step job through an AI agent more than twice
+- Builders who keep re-explaining the same workflow in new chats
+- Teams standardizing how agents do recurring work
+
+## More by Selvan
+
+- [TokenWise](https://github.com/selvangit/tokenwise) — get more real work out of every Claude usage limit
+- [Trip Value Planner](https://github.com/selvangit/trip-value-planner-skill) — plan trips on total value, not headline price
+- [Claude Trader Swarm](https://github.com/selvangit/claude-trader-swarm) — an evolution harness for paper-trading strategy agents
+- Writing: [Selvan on AI](https://selvan1p.substack.com) — a daily AI newsletter
 
 ## License
 
-MIT — see `LICENSE`.
+MIT
