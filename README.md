@@ -18,7 +18,10 @@ Separate agents per task means separate prompts to maintain, and most of them en
 
 ## See it
 
-<!-- SCREENSHOT/EXAMPLE PLACEHOLDER: add one worked example here — e.g. a screenshot of a generated playbook file, or a short before/after (job described in chat → the playbook it produced). -->
+Before: "research X overnight" re-explained in chat every time, results
+uncheckable. After: one playbook file — interview answers, toolbox,
+definition of done — the agent runs the same way every time.
+See the full worked example: [a playbook for a long-running agent](examples/long-running-agent-playbook.md).
 
 ## Install
 
