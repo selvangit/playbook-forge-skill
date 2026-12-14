@@ -23,6 +23,8 @@ uncheckable. After: one playbook file — interview answers, toolbox,
 definition of done — the agent runs the same way every time.
 See the full worked example: [a playbook for a long-running agent](examples/long-running-agent-playbook.md).
 
+Second worked example: [audit your agent harness before you add to it](examples/harness-audit-playbook.md) — keep / merge / delete, with a definition of done.
+
 ## Install
 
 Copy this folder into your Claude skills directory:
